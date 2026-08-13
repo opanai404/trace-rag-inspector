@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TraceRAG Inspector</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-labelledby="app-title">
+        <div class="masthead">
+          <div>
+            <p class="eyebrow">Heuristic demo corpus</p>
+            <h1 id="app-title">TraceRAG Inspector</h1>
+          </div>
+          <div class="status-pill" id="healthStatus">Index loading</div>
+        </div>
+
+        <form class="query-bar" id="queryForm">
+          <label class="sr-only" for="queryInput">Query</label>
+          <input
+            id="queryInput"
+            name="query"
+            type="search"
+            value="How is water damage coverage evaluated?"
+            maxlength="500"
+            autocomplete="off"
+          >
+          <label class="topk-label" for="topK">Top K</label>
+          <input id="topK" name="topK" type="number" min="1" max="10" value="5">
+          <button class="run-button" type="submit" aria-label="Run query">
+            <span aria-hidden="true">/</span>
+            <span>Run</span>
+          </button>
+        </form>
+
+        <div class="sample-row" aria-label="Sample queries">
+          <button type="button" data-query="How is water damage coverage evaluated?">Water coverage</button>
+          <button type="button" data-query="What does the provenance graph show?">Graph provenance</button>
+          <button type="button" data-query="When should a demo claim be escalated?">Escalation</button>
+        </div>
+
+        <section class="answer-panel" aria-labelledby="answer-title">
+          <div class="section-head">
+            <h2 id="answer-title">Answer</h2>
+            <span id="disclosureTag">Local heuristic</span>
+          </div>
+          <p id="answerText">Run a query to inspect local retrieval.</p>
+        </section>
+
+        <section class="evidence-panel" aria-labelledby="evidence-title">
+          <div class="section-head">
+            <h2 id="evidence-title">Evidence</h2>
+            <span id="resultCount">0 chunks</span>
+          </div>
+          <div id="evidenceList" class="evidence-list"></div>
+        </section>
+      </section>
+
+      <aside class="trace-rail" aria-label="Provenance trace">
+        <section class="trace-section" aria-labelledby="graph-title">
+          <div class="section-head">
+            <h2 id="graph-title">Graph</h2>
+            <span id="graphCount">0 links</span>
+          </div>
+          <svg id="graphSvg" role="img" aria-label="Query to evidence graph" viewBox="0 0 420 300"></svg>
+        </section>
+
+        <section class="trace-section" aria-labelledby="timeline-title">
+          <div class="section-head">
+            <h2 id="timeline-title">Timeline</h2>
+            <span id="timelineCount">0 events</span>
+          </div>
+          <ol id="timelineList" class="timeline-list"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

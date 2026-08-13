@@ -1,0 +1,42 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TraceRAG Inspector preview</title>
+  <desc id="desc">Dark technical dashboard preview with query, evidence, graph, and timeline panels.</desc>
+  <rect width="1200" height="675" fill="#071016"/>
+  <path d="M0 86H1200M0 172H1200M0 258H1200M0 344H1200M0 430H1200M0 516H1200M0 602H1200" stroke="#214053" stroke-opacity="0.38"/>
+  <path d="M86 0V675M172 0V675M258 0V675M344 0V675M430 0V675M516 0V675M602 0V675M688 0V675M774 0V675M860 0V675M946 0V675M1032 0V675M1118 0V675" stroke="#214053" stroke-opacity="0.26"/>
+  <rect x="50" y="44" width="690" height="94" rx="8" fill="#0C1720" stroke="#214053"/>
+  <text x="82" y="84" fill="#B7F94F" font-family="Inter, Arial" font-size="18" font-weight="700">HEURISTIC DEMO CORPUS</text>
+  <text x="82" y="119" fill="#E6F4F3" font-family="Inter, Arial" font-size="42" font-weight="800">TraceRAG Inspector</text>
+  <rect x="50" y="160" width="690" height="62" rx="8" fill="#0C1720" stroke="#39D7FF" stroke-opacity="0.7"/>
+  <text x="82" y="199" fill="#E6F4F3" font-family="Inter, Arial" font-size="23">How is water damage coverage evaluated?</text>
+  <rect x="50" y="244" width="690" height="138" rx="8" fill="#0C1720" stroke="#214053"/>
+  <text x="82" y="286" fill="#39D7FF" font-family="Inter, Arial" font-size="21" font-weight="800">Answer</text>
+  <text x="82" y="326" fill="#D9EBEC" font-family="Inter, Arial" font-size="22">Local lexical index found cited evidence from seeded Markdown.</text>
+  <text x="82" y="358" fill="#D9EBEC" font-family="Inter, Arial" font-size="22">Coverage depends on source, notice, mitigation, and exclusions. [C1]</text>
+  <rect x="50" y="404" width="690" height="226" rx="8" fill="#0C1720" stroke="#214053"/>
+  <text x="82" y="448" fill="#39D7FF" font-family="Inter, Arial" font-size="21" font-weight="800">Evidence</text>
+  <rect x="82" y="472" width="606" height="54" rx="8" fill="#101D27" stroke="#214053"/>
+  <rect x="82" y="544" width="606" height="54" rx="8" fill="#101D27" stroke="#214053"/>
+  <text x="104" y="506" fill="#E6F4F3" font-family="Inter, Arial" font-size="20">1. Water Damage Triage</text>
+  <text x="104" y="578" fill="#E6F4F3" font-family="Inter, Arial" font-size="20">2. Coverage Scope</text>
+  <rect x="770" y="44" width="380" height="338" rx="8" fill="#0C1720" stroke="#214053"/>
+  <text x="802" y="86" fill="#39D7FF" font-family="Inter, Arial" font-size="21" font-weight="800">Graph</text>
+  <line x1="850" y1="220" x2="960" y2="142" stroke="#39D7FF" stroke-width="4" stroke-opacity="0.6"/>
+  <line x1="850" y1="220" x2="960" y2="245" stroke="#39D7FF" stroke-width="4" stroke-opacity="0.6"/>
+  <line x1="960" y1="142" x2="1060" y2="155" stroke="#39D7FF" stroke-width="4" stroke-opacity="0.6"/>
+  <line x1="960" y1="245" x2="1060" y2="260" stroke="#39D7FF" stroke-width="4" stroke-opacity="0.6"/>
+  <circle cx="850" cy="220" r="23" fill="#39D7FF"/>
+  <circle cx="960" cy="142" r="17" fill="#B7F94F"/>
+  <circle cx="960" cy="245" r="17" fill="#B7F94F"/>
+  <circle cx="1060" cy="155" r="17" fill="#F0BD64"/>
+  <circle cx="1060" cy="260" r="17" fill="#F0BD64"/>
+  <rect x="770" y="404" width="380" height="226" rx="8" fill="#0C1720" stroke="#214053"/>
+  <text x="802" y="448" fill="#39D7FF" font-family="Inter, Arial" font-size="21" font-weight="800">Timeline</text>
+  <path d="M814 478V596" stroke="#39D7FF" stroke-width="3"/>
+  <circle cx="814" cy="490" r="6" fill="#B7F94F"/>
+  <circle cx="814" cy="536" r="6" fill="#B7F94F"/>
+  <circle cx="814" cy="582" r="6" fill="#B7F94F"/>
+  <text x="840" y="498" fill="#E6F4F3" font-family="Inter, Arial" font-size="19">Query accepted</text>
+  <text x="840" y="544" fill="#E6F4F3" font-family="Inter, Arial" font-size="19">Chunk ranked #1</text>
+  <text x="840" y="590" fill="#E6F4F3" font-family="Inter, Arial" font-size="19">Answer assembled</text>
+</svg>
